@@ -14,7 +14,7 @@
 - [Events](#events)
 - [Testing](#testing)
 - [Differences from PHP](#differences-from-php)
-- [Not yet ported (planned for 0.2)](#not-yet-ported-planned-for-02)
+- [Not yet ported (planned for a later release)](#not-yet-ported-planned-for-a-later-release)
 - [License](#license)
 
 ## Installation
@@ -139,7 +139,7 @@ cargo test --all-features
 - The default store is the application's default cache store; PHP defaults to `file`.
 - PHP's `CacheResponse::for()` middleware argument is `cache_response_for(CacheFor::seconds(..))`.
 
-## Not yet ported (planned for 0.2)
+## Not yet ported (planned for a later release)
 
 - Cache tags (`cache.tag`, tags in `CacheResponse::for`): Laravel Rust's cache has no tags.
 - Route attributes (`#[Cache]`, `#[FlexibleCache]`, `#[NoCache]`) and the flexible (stale-while-revalidate) middleware.

@@ -4,6 +4,11 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+## 0.2.0 — 2026-12-04
+
+- Requires laravel-rust 0.2. Its `laravel::db::migrations!` macro is now declared at module level (`laravel::db::migrations!(fn migrations = "...");`), so applications on laravel-rust 0.1 stay on the previous release.
+- `sqlite`, `postgres` and `mysql` features that enable the matching Laravel database driver, like the other Rivervo packages: laravel-rust 0.2's database layer needs a driver to build, so the docs and the library on its own build with one of them.
+
 ## 0.1.0 — 2026-12-02
 
 First release.

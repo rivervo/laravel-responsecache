@@ -1,0 +1,12 @@
+{
+  "ports": "spatie/laravel-responsecache",
+  "parity": "partial",
+  "missing": [
+    "Cache tags (cache.tag setting, tags in CacheResponse::for)",
+    "Route attributes #[Cache], #[FlexibleCache] and #[NoCache]",
+    "Flexible (stale-while-revalidate) caching middleware",
+    "Caching file responses (BinaryFileResponse)",
+    "Custom serializer class",
+    "Custom hasher class"
+  ]
+}
